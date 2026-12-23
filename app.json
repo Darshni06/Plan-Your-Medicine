@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "PYM_Fresh",
+    "slug": "PYM_Fresh",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.darshni.PYM_Fresh"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "144d4d8e-3d36-4d7c-b855-819b100415d8"
+      }
+    },
+    "owner": "darshni",
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

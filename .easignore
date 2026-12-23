@@ -1,0 +1,8 @@
+# Ignore entire AppData folder (fixes your error)
+AppData/
+
+# Common Node/EAS exclusions
+node_modules/
+.expo/
+android/
+ios/
